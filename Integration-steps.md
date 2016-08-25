@@ -3,7 +3,7 @@ uniquegallery-lib Library/Module used to integrate the customized gallery. As al
 
 **Step1.** Download uniquegallery-lib from souce code and add as module dependency.
 
-Here link for [How to add a module dependency to your project ](http://stackoverflow.com/questions/18656023/androidstudio-module-dependencies-in-gradle)
+Here [How to add a module dependency to your project ](http://stackoverflow.com/questions/18656023/androidstudio-module-dependencies-in-gradle)
 
 **Step2.** Create class which extends Application in your code & write below code
 
