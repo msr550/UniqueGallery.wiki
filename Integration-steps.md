@@ -57,3 +57,9 @@ Here [How to add a module dependency to your project? ](http://stackoverflow.com
 **`PhotoEntry` class contains data related to photo**
 
 **`VideoEntry` class contains data related to video**
+
+_**## Screenshots for UniqueGallery library**_
+
+[Gallery with only photos](https://drive.google.com/open?id=0Bz4bjZxHrdl8bUxNUWdXNkljdGc)
+
+![Gallery with photos and videos](https://drive.google.com/open?id=0Bz4bjZxHrdl8RFg3dEIxU3RiZms)
