@@ -54,4 +54,4 @@ uniquegallery-lib Library/Module used to integrate the customized gallery. As al
 
 **`PhotoEntry` class contains data related to photo**
 
-**`VideoEntry` class contains data related to photo**
+**`VideoEntry` class contains data related to video**
