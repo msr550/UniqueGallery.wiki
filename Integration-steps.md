@@ -1,7 +1,9 @@
 ### **Steps to integrate uniquegallery-lib**
 uniquegallery-lib Library/Module used to integrate the customized gallery. As all of you Know If we want pick image or video from gallery we need call Intent with ACTION_PICK. But here the problem is in different devices it behaves differently and there is no proper solution to pick the image/video dynamically. To avoid the this problem I have created uniquegallery-lib. By Using below simple steps you can use this library.
 
-**Step1.** Download uniquegallery-lib and add as module dependency.
+**Step1.** Download uniquegallery-lib from souce code and add as module dependency.
+
+Here link for [How to add a module dependency to your project ](http://stackoverflow.com/questions/18656023/androidstudio-module-dependencies-in-gradle)
 
 **Step2.** Create class which extends Application in your code & write below code
 
