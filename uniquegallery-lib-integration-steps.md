@@ -17,19 +17,19 @@ uniquegallery-lib Library/Module used to integrate the customized gallery. As al
 Now everything is setup. If you want to pick image/video/both from the out customized gallery follow below steps
 * If you want pick image from gallery call intent by like this
 
-        intent = new Intent(this, AlbumActivity.class);
+        Intent intent = new Intent(this, AlbumActivity.class);
         intent.putExtra(Data.EXTRA_TYPE, Media.PHOTO);
         startActivityForResult(intent, REQUEST_CODE);
 
 * If you want pick video from gallery call intent by like this
 
-        intent = new Intent(this, AlbumActivity.class);
+        Intent intent = new Intent(this, AlbumActivity.class);
         intent.putExtra(Data.EXTRA_TYPE, Media.VIDEO);
         startActivityForResult(intent, REQUEST_CODE);
 
 * If you want pick image/video from gallery call intent by like this
 
-        intent = new Intent(this, PhotosVideosAlbumActivity.class);
+        Intent intent = new Intent(this, PhotosVideosAlbumActivity.class);
         startActivityForResult(intent, REQUEST_CODE);
 
 
