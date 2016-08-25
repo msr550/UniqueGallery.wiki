@@ -62,4 +62,4 @@ _**## Screenshots for UniqueGallery library**_
 
 [Gallery with only photos](https://drive.google.com/open?id=0Bz4bjZxHrdl8bUxNUWdXNkljdGc)
 
-![Gallery with photos and videos](https://drive.google.com/open?id=0Bz4bjZxHrdl8RFg3dEIxU3RiZms)
+[Gallery with photos and videos](https://drive.google.com/open?id=0Bz4bjZxHrdl8RFg3dEIxU3RiZms)
